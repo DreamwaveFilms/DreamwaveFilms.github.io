@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dreamwave Films//Premiere//HE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:rift-premiere-20270108@dreamwavefilms.github.io
+DTSTAMP:20261201T160000Z
+DTSTART:20270108T160000Z
+DTEND:20270108T172000Z
+SUMMARY:בכורת הסרט: העולם המקביל – הסדק
+DESCRIPTION:קישור לאתר הסרט: https://dreamwavefilms.github.io/
+URL:https://dreamwavefilms.github.io/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:הבכורה מתחילה בעוד חצי שעה
+END:VALARM
+END:VEVENT
+END:VCALENDAR
